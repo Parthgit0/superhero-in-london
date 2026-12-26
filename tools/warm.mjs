@@ -1,0 +1,4 @@
+// How long until every material is ready, and Tower Bridge after that.
+import { chromium } from 'playwright-core';
+const b = await chromium.launch({ channel: 'chrome', headless: true, args: ['--use-angle=metal', '--enable-gpu'] }), p = await b.newPage({ viewport: { width: 1280, height: 720 } }); await p.goto('http://localhost:5240/?quick'); await p.waitForFunction(() => window.LDN?.man && LDN.mode === 'hero', null, { timeout: 60000 }); const t = Date.now(), n0 = await p.evaluate(() => LDN.waiting.size); await p.waitForFunction(() => !LDN.waiting.size, null, { timeout: 40000 }).catch(() => console.log('still waiting')); console.log(n0, 'materials to come, all ready after', Date.now() - t, 'ms');
+await p.evaluate(() => { const k = Math.cos(51.508 * Math.PI / 180) * 111320; LDN.man.put((-.0759 + .1281) * k, -(51.5044 - 51.508) * 111260, .2); }); await p.waitForTimeout(3500); await p.screenshot({ path: 'work/warm.jpg', type: 'jpeg' }); await b.close();
