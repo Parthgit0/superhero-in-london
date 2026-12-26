@@ -1,6 +1,6 @@
-# The Night Courier: swing through London
+# Superhero in London
 
-A masked hero on a rope, in a real 3D London, in the browser. Play it: https://parthgit0.github.io/night-courier/
+A masked hero on a rope, in a real 3D London, in the browser. Play it: https://parthgit0.github.io/superhero-in-london/
 
 Hold `Space` to swing and let go to fly. `W` `A` `S` `D` move, `Shift` runs, the mouse looks. Run at a wall to climb it. `F` pulls you to where you look, `J` opens the menu. On a touchscreen: left thumb moves, right thumb looks, hold Swing.
 
